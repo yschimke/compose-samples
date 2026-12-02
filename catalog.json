@@ -1618,8 +1618,8 @@
     "androidx.wear.compose:compose-material3",
     "androidx.wear.compose:compose-foundation"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:33:19.706Z",
+  "renderer": "compose-preview 2.107.3",
+  "generatedAt": "2026-12-02T02:42:33.548Z",
   "display": {
     "surface": "dark",
     "hero": "Episode/Latest"
