@@ -1,6 +1,6 @@
 [versions]
-composeAiPreview = "2.101.0"
-composeAiPreviewAnnotations = "3.28.0"
+composeAiPreview = "2.109.2"
+composeAiPreviewAnnotations = "3.30.4"
 accompanist = "0.37.3"
 android-material3 = "1.14.0"
 androidGradlePlugin = "9.2.1"
