@@ -5005,8 +5005,8 @@
     "androidx.compose.material3:material3",
     "androidx.compose.material3.adaptive:adaptive"
   ],
-  "renderer": "compose-preview 2.103.1",
-  "generatedAt": "2026-11-25T02:33:46.996Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T02:33:27.382Z",
   "display": {
     "surface": "dark",
     "hero": "Home/Screen"
