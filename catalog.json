@@ -4785,8 +4785,8 @@
     "androidx.compose.material3.adaptive:adaptive",
     "androidx.navigation3:navigation3"
   ],
-  "renderer": "compose-preview 2.107.3",
-  "generatedAt": "2026-12-02T02:41:29.776Z",
+  "renderer": "compose-preview 2.109.2",
+  "generatedAt": "2026-12-09T02:32:43.427Z",
   "display": {
     "surface": "light",
     "hero": "Screens/Home feed"
