@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **12** |
 | Components with a11y greenlines | **9** |
 | Library | `androidx.compose.material3:material3`<br>`androidx.compose.material3.adaptive:adaptive` |
-| Renderer | compose-preview 2.109.2 |
+| Renderer | compose-preview 2.112.0 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-09 |
+| Generated | 2026-12-16 |
 
 ## Components by group
 
