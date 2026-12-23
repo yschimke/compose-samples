@@ -44,9 +44,9 @@ customising the live render are two ends of one workflow.
 | Editable design vectors (figma-svg) | **34** |
 | Components with a11y greenlines | **11** |
 | Library | `custom design system (JetsnackTheme)` |
-| Renderer | compose-preview 2.109.2 |
+| Renderer | compose-preview 2.115.2 |
 | Schema | `design-parity-catalog/v1` |
-| Generated | 2026-12-09 |
+| Generated | 2026-12-23 |
 
 ## Components by group
 
